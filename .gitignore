@@ -104,5 +104,7 @@ private/
 /.codex/*
 !/.codex/AGENTS.md
 !/.codex/config.toml
+!/.codex/writer.config.toml
+!/.codex/codex-write.sh
 /.codex-switcher/*
 !/.codex-switcher/settings.json

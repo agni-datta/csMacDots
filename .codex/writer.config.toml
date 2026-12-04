@@ -1,0 +1,46 @@
+# Lean profile for prose drafting delegated from Claude Code: `codex exec -p writer`.
+# It loads no plugins, MCP servers or memories at startup; the prompt names
+# the files and rules to read, and Codex reads them on demand.
+model_reasoning_effort = "high"
+# Skip automatic AGENTS.md loading; codex-write.sh names the rules to read.
+project_doc_max_bytes = 0
+
+[features]
+memories = false
+js_repl = false
+
+[memories]
+generate_memories = false
+use_memories = false
+
+[mcp_servers.node_repl]
+enabled = false
+[mcp_servers.computer-use]
+enabled = false
+[mcp_servers.cs-latex]
+enabled = false
+[mcp_servers.cs-website]
+enabled = false
+
+[plugins."visualize@openai-bundled"]
+enabled = false
+[plugins."browser@openai-bundled"]
+enabled = false
+[plugins."codex-app-tools@openai-bundled"]
+enabled = false
+[plugins."unified-computer-use@openai-bundled"]
+enabled = false
+[plugins."documents@openai-primary-runtime"]
+enabled = false
+[plugins."pdf@openai-primary-runtime"]
+enabled = false
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = false
+[plugins."presentations@openai-primary-runtime"]
+enabled = false
+[plugins."template-creator@openai-primary-runtime"]
+enabled = false
+[plugins."computer-use@openai-bundled"]
+enabled = false
+[plugins."latex@openai-bundled"]
+enabled = false
