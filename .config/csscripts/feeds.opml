@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Subscriptions</title>
+  </head>
+  <body>
+    <outline text="Tech">
+      <outline type="rss" text="TCS+" title="TCS+" xmlUrl="https://tcsplus.wordpress.com/feed/" htmlUrl="https://tcsplus.wordpress.com" />
+      <outline type="rss" text="Windows On Theory" title="Windows On Theory" xmlUrl="https://windowsontheory.org/feed/" htmlUrl="https://windowsontheory.org" />
+      <outline type="rss" text="IACR News" title="IACR News" xmlUrl="https://www.iacr.org/news/rss/" htmlUrl="https://www.iacr.org/news/" />
+      <outline type="rss" text="ACM SIGACT News" title="ACM SIGACT News" xmlUrl="https://rss.acm.org/dl/J697.xml" htmlUrl="http://dl.acm.org/citation.cfm?id=3744715" />
+      <outline type="rss" text="CS Theory Events" title="CS Theory Events" xmlUrl="https://cstheory-events.org/feed/" htmlUrl="https://cstheory-events.org" />
+      <outline type="rss" text="My Choices (Oded Goldreich)" title="My Choices (Oded Goldreich)" xmlUrl="http://www.wisdom.weizmann.ac.il/~oded/mychoice.rss" htmlUrl="http://www.wisdom.weizmann.ac.il/~oded/my-choice.html" />
+      <outline type="rss" text="ECCC - Reports" title="ECCC - Reports" xmlUrl="https://eccc.weizmann.ac.il/feeds/reports/" htmlUrl="https://eccc.weizmann.ac.il/" />
+      <outline type="rss" text="Quanta Magazine" title="Quanta Magazine" xmlUrl="https://www.quantamagazine.org:443/feed/" htmlUrl="https://www.quantamagazine.org" />
+      <outline type="rss" text="Science News" title="Science News" xmlUrl="https://www.sciencenews.org/feed" htmlUrl="https://www.sciencenews.org" />
+      <outline type="rss" text="Theory Announcements" title="Theory Announcements" xmlUrl="http://dmatheorynet.blogspot.com/feeds/posts/default" htmlUrl="http://dmatheorynet.blogspot.com/" />
+      <outline type="rss" text="Theory of Computing Report" title="Theory of Computing Report" xmlUrl="https://theory.report/rss20.xml" htmlUrl="" />
+      <outline type="rss" text="Theoretical Computer Science Jobs" title="Theoretical Computer Science Jobs" xmlUrl="https://cstheory-jobs.org/feed/" htmlUrl="https://cstheory-jobs.org" />
+      <outline type="rss" text="Property Testing Review" title="Property Testing Review" xmlUrl="https://ptreview.sublinear.info/feed/" htmlUrl="https://ptreview.sublinear.info" />
+      <outline type="rss" text="arXiv cs.CR" title="arXiv cs.CR" xmlUrl="https://rss.arxiv.org/rss/cs.CR" htmlUrl="" />
+      <outline type="rss" text="Cryptology ePrint Archive" title="Cryptology ePrint Archive" xmlUrl="https://eprint.iacr.org/rss/rss.xml" htmlUrl="" />
+    </outline>
+  </body>
+</opml>

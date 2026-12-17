@@ -224,6 +224,8 @@ cask "font-cinzel"
 cask "font-computer-modern"
 # Cousine patched with Nerd Fonts developer icons
 cask "font-cousine-nerd-font"
+# Geometric sans serif typeface with variable weight and optical size
+cask "font-dm-sans"
 # Old-style serif typeface for Latin, Greek and Cyrillic
 cask "font-eb-garamond"
 # Geometric sans serif typeface with variable weight
