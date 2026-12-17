@@ -36,6 +36,7 @@ cache/
 .zcompdump.*
 .zsh_history
 .fzf.zsh
+!.config/fzf/.fzf.zsh
 
 # GNU PG (private keys must never be committed)
 .gnupg/
@@ -64,15 +65,21 @@ cache/
 .config/raycast/extensions/
 
 # VSCode / Cursor / Windsurf workspace state
-.config/cursor/
-.config/vscode/
-.config/devin/
+.config/cursor/*
+!.config/cursor/extensions.conf
+.config/vscode/*
+!.config/vscode/extensions.conf
+.config/devin/*
+!.config/devin/config.json
 .config/opencode/
 .config/github-copilot/
 
-# Tool data/state directories (not config)
-.config/gh/
-.config/homebrew/
+# Tool data and state, apart from the config files that we back up
+.config/gh/*
+!.config/gh/config.yml
+!.config/gh/hosts.yml
+.config/homebrew/*
+!.config/homebrew/installed_brew.conf
 
 # Large user content directories
 Drive/
