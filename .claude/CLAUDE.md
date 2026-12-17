@@ -1,5 +1,3 @@
-<!-- @format -->
-
 # Global agent instructions
 
 Before editing a project, locate its workspace-root `AGENTS.md` and read the

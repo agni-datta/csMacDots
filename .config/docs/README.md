@@ -1,13 +1,3 @@
----
-title: "csMacDots"
-aliases: "csMacDots"
-linter-yaml-title-alias: "csMacDots"
-date created: Wednesday, October 8th 2025, 11:43:21 pm
-date modified: 2026-07-21
----
-
-<!-- @format -->
-
 # csMacDots
 
 ## TL;DR
