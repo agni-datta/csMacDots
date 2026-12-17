@@ -300,3 +300,6 @@ zstyle ':fzf-tab:*' switch-group ',' '.'
 ################################################################################
 # End
 ################################################################################
+
+# Added by Antigravity IDE
+export PATH="/Users/agnidatta/.antigravity-ide/antigravity-ide/bin:$PATH"

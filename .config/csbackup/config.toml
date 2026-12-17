@@ -1,0 +1,41 @@
+# csbackup settings. yadm tracks this file, so every machine shares it.
+# After editing, run `csbackup status` to check it.
+
+[dotfiles]
+# The Git URL of the yadm repository. `csbackup setup` clones it on a new machine.
+repo = "https://github.com/agni-datta/csMacDots.git"
+# Push the backup commit to the remote after every backup.
+push = true
+
+[packages]
+# Package managers whose lists we save. "auto" saves every one that is installed.
+# Known names: brew, apt, dnf, pacman, flatpak, uv, code, cursor.
+managers = ["auto"]
+
+[schedule]
+# How often the automatic backup runs, in hours.
+every_hours = 12
+
+# One [[mirror]] block per folder to copy to an external disk. A mirror runs
+# only while its disk is mounted, so a scheduled backup skips it otherwise.
+# volume_uuid is optional and pins the disk even after you rename it.
+[[mirror]]
+name = "Files"
+source = "~/Drive/Files"
+volume = "/Volumes/AD's HDD"
+target = "Drive/Files"
+volume_uuid = "0504FC18-FFD0-320B-A5CC-2ABC3D881B31"
+
+[[mirror]]
+name = "Repositories"
+source = "~/Drive/Repositories"
+volume = "/Volumes/AD's HDD"
+target = "Drive/Repositories"
+volume_uuid = "0504FC18-FFD0-320B-A5CC-2ABC3D881B31"
+
+[[mirror]]
+name = "Music"
+source = "~/Drive/Music"
+volume = "/Volumes/AD's HDD"
+target = "Media/Music"
+volume_uuid = "0504FC18-FFD0-320B-A5CC-2ABC3D881B31"
