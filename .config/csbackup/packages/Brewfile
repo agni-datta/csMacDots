@@ -340,14 +340,14 @@ cask "sf-symbols"
 cask "signal"
 # PDF reader and note-taking application
 cask "skim"
+# Team communication and collaboration software
+cask "slack"
 # Web browser focusing on security
 cask "tor-browser"
 # Custom Discord App
 cask "vesktop"
 # Open-source code editor
 cask "visual-studio-code"
-# Menu bar toolkit with keep-awake, system monitor and volume mixer
-cask "vorssaint"
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # Photo viewer and image manager

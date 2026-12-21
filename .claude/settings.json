@@ -1,4 +1,9 @@
 {
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
   "model": "opus",
   "enableWorkflows": true,
   "effortLevel": "high",
@@ -13,7 +18,7 @@
   },
   "timeFormat": "24-hour",
   "theme": "auto",
-  "verbose": false,
+  "verbose": true,
   "switchModelsOnFlag": false,
   "fileCheckpointingEnabled": false,
   "inputNeededNotifEnabled": true,
