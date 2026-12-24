@@ -26,4 +26,4 @@ List the archive's files with `yadm decrypt -l`. On a replacement machine, impor
 
 ### License
 
-No separate license is provided; applicable law reserves all otherwise ungranted rights.
+These dotfiles are available under the [MIT License](LICENSE).
